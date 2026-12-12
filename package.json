@@ -1,0 +1,17 @@
+{
+  "name": "matcha-club",
+  "private": true,
+  "workspaces": [
+    "apps/mobile",
+    "packages/design-tokens"
+  ],
+  "scripts": {
+    "web": "npm run web -w @matcha/mobile",
+    "typecheck": "npm run typecheck -w @matcha/mobile",
+    "build:web": "npm run build:web -w @matcha/mobile",
+    "test": "node --test --test-isolation=none tests/*.test.mts"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

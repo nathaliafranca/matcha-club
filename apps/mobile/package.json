@@ -1,0 +1,31 @@
+{
+  "name": "@matcha/mobile",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "build:web": "expo export --platform web"
+  },
+  "dependencies": {
+    "@expo-google-fonts/bricolage-grotesque": "^0.4.0",
+    "@expo-google-fonts/fraunces": "^0.4.0",
+    "@expo-google-fonts/inter": "^0.4.0",
+    "@expo/metro-runtime": "~6.1.0",
+    "@expo/vector-icons": "^15.0.3",
+    "@matcha/design-tokens": "*",
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "expo": "~54.0.0",
+    "expo-font": "~14.0.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-web": "~0.21.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "typescript": "~5.9.2"
+  }
+}

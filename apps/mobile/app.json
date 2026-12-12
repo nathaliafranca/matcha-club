@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Matcha Club",
+    "slug": "matcha-club",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}
